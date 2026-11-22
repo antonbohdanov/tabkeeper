@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "TabKeeper — tabs & sessions",
+  "version": "0.1.1",
+  "description": "Local-first tab and session manager: autosave, versioned backups, tab suspending, search, import from OneTab and Session Buddy. No accounts, no servers.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA48vQTluB41D0gRey7qrfRMqJbOTOkeXlR9c+q9hlAR43mw6wDwHNZJHl8tu7OGDnOFRpfJhsxg36+JSmELixt4puzxMqmbJV6ky9GU/eHUB6wNQsml/Ke3uRICh8Cr9GIgDBEx6qeyfcdkK5m+U/zKJ8jzieHsnMtBgI0fVqXv0En1sjqPd2Zt4VThXZJZxIOPpP3Qg6Xqz/zMK80T+pvrN5TWi0cWr0p9HJ3DHKB0Lbhb9ZDvyTorJuPKW30M3lUdG5cZqYo0B8vkPUl7G8KxCPgp+o6drfupHeQAHH6SOWiePP3QvCkqqUzo49ycOYzn1Rj3tzxgkZp8jfkoHQhQIDAQAB",
+  "permissions": ["tabs", "storage", "alarms"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "TabKeeper"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

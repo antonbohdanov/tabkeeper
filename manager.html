@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="styles.css">
+<title>TabKeeper — session manager</title>
+</head>
+<body class="manager">
+  <header class="m-header">
+    <h1>🗂 TabKeeper</h1>
+    <div class="m-toolbar">
+      <input id="search" type="search" placeholder="Search open and saved tabs…">
+      <button id="save-all">💾 Save all windows</button>
+      <button id="export-json">⬇ Export JSON</button>
+      <button id="export-bookmarks">⬇ Export to bookmarks</button>
+      <button id="import-btn">⬆ Import OneTab / Session Buddy</button>
+      <input id="import-file" type="file" accept=".txt,.json,.csv" hidden>
+    </div>
+  </header>
+
+  <section id="open-section">
+    <h2>Open now</h2>
+    <div id="open-list"></div>
+  </section>
+
+  <section id="sessions-section">
+    <h2>Sessions</h2>
+    <div id="sessions-list"></div>
+  </section>
+
+  <section id="backups-section">
+    <h2>Backup versions</h2>
+    <p class="hint">A full snapshot of all sessions is taken before every change. If something goes missing, roll back here.</p>
+    <div id="backups-list"></div>
+  </section>
+
+  <section id="settings-section">
+    <h2>Settings</h2>
+    <label class="setting">
+      <input type="checkbox" id="autosave-enabled">
+      Autosave every
+      <input type="number" id="autosave-min" min="5" max="240" step="5"> minutes
+    </label>
+    <div class="setting">
+      Never suspend:
+      <span id="whitelist-view"></span>
+    </div>
+  </section>
+
+  <script src="common.js"></script>
+  <script src="manager.js"></script>
+</body>
+</html>

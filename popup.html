@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="styles.css">
+<title>TabKeeper</title>
+</head>
+<body class="popup">
+  <div class="pop-header">
+    <span class="logo">🗂 TabKeeper</span>
+  </div>
+  <div class="pop-actions">
+    <button id="save-window">💾 Save this window as a session</button>
+    <button id="suspend-tab">😴 Suspend current tab</button>
+    <button id="suspend-others">😴 Suspend other tabs in window</button>
+    <button id="whitelist-toggle">✅ Never suspend this site</button>
+  </div>
+  <div class="pop-search">
+    <input id="search" type="search" placeholder="Search open and saved tabs…">
+    <div id="search-results"></div>
+  </div>
+  <div class="pop-footer">
+    <button id="open-manager" class="link">Open session manager →</button>
+  </div>
+  <script src="common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
