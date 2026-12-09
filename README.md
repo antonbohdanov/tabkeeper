@@ -2,7 +2,7 @@
 
 Local-first tab and session manager for Chrome (Manifest V3).
 
-**Principles:** no accounts, no servers, your data never leaves your machine. The extension requests **no host permissions at all**. Fully open source — audit it yourself.
+**Principles:** no accounts, no publisher server, no analytics. Your sessions stay on your machine and are never sent to us. The extension requests **no host permissions at all**; the only network requests are ordinary image loads for tab favicons, described under Data storage. Fully open source — audit it yourself.
 
 ## Features
 
@@ -28,7 +28,9 @@ Local-first tab and session manager for Chrome (Manifest V3).
 
 ## Data storage
 
-Everything lives in `chrome.storage.local` — on your disk, inside your Chrome profile. The extension makes no network requests.
+Everything lives in `chrome.storage.local` — on your disk, inside your Chrome profile. TabKeeper sends nothing to a publisher server: there is no backend, no account and no telemetry.
+
+One thing does touch the network: the manager page shows the favicon of each open and saved tab when its image address is available, and Chrome loads those images from the sites themselves. Those sites can see an ordinary image request, including your IP address and the usual request headers. Version 0.1.1 has no setting to turn favicons off.
 
 ## License
 
